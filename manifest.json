@@ -1,0 +1,16 @@
+{
+  "name": "@ubiquity-os/command-demo",
+  "short_name": "ubiquity-os/command-demo@i2008-envprobe",
+  "description": "Ubiquity-os demo plugin.",
+  "ubiquity:listeners": [
+    "issue_comment.edited",
+    "issue_comment.created",
+    "issues.labeled"
+  ],
+  "skipBotEvents": false,
+  "configuration": {
+    "default": {},
+    "type": "object",
+    "properties": {}
+  }
+}
